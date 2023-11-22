@@ -1,3 +1,5 @@
+![IMG_0012](https://github.com/mission23/media/assets/140292625/dc52a44b-3a8a-4922-bf4b-c2fcb9dc7aae)
+
 # welcome
 welcome to the media professionals wiki for the Creator’s mission 23 for life on earth. 
 
@@ -9,3 +11,6 @@ background information for any company objective in mission 23 or issue the Serv
 
 # wiki under construction 
 as of 2023-11-22 we are beginning to consolidate any previously posted articles and communications here. if you don’t see an article, please give it a couple of days. or use the discussions. 
+
+# discussions
+we invite anyone in the media to use the [discussions](https://github.com/mission23/media/discussions) and will help us answer questions faster. 
