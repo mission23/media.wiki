@@ -1,7 +1,11 @@
-welcome to the media wiki for the Creator’s mission 23 for life on earth. 
+# welcome
+welcome to the media professionals wiki for the Creator’s mission 23 for life on earth. 
 
+## what’s here
 here you will find articles, press releases, a quote database for then Creator’s direct quotes, supporting a/v materials, along with information intended just for broadcast and print media professionals and entities. 
 
+## mission 23 wiki
 background information for any company objective in mission 23 or issue the Servants have been tasked with handling can be found in the mission 23 wiki. 
 
-As of 2023-11-22 we are beginning to 
+# wiki under construction 
+as of 2023-11-22 we are beginning to consolidate any previously posted articles and communications here. if you don’t see an article, please give it a couple of days. or use the discussions. 
