@@ -1,0 +1,3 @@
+We are focused on [The CIA Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-CIA-Massacre-of-Mount-Calvary-Baptist-Church) and [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) spawned as a result of the coverup operation. See [offline notice](https://github.com/mission23/mission23/wiki#most-content-offline).
+***
+Dealing with a true Servant of the Creator? Something you read or heard seem implausible? Or too good to be true? [#PrayToVerify](https://github.com/mission23/media/wiki) anything you see on github.com/mission23
