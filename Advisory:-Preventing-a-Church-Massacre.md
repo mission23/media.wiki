@@ -4,7 +4,10 @@ The CIA blocked all exits with armed personnel and killed all of the individuals
 
 The Creator advises that additional groups have started forming and carrying out attacks of their own. Therefore, We are urging everyone to be vigilant on their way to church and to appoint a couple of members to keep watch during services. 
 
-These attacks have been so deadly, no congregants left alive, due to the element of surprise and the blocking of all exits and the diversion of mobile phone calls which prevents calls to 911. 
+These attacks have been so deadly, no congregants left alive, due to the element of surprise and the blocking of all exits and the diversion of mobile phone calls which prevents calls to 911.
+
+
+
 
 ## Every Churchgoer
 Protect your church family by doing these seven simple things:
@@ -34,3 +37,7 @@ Protect your church family by doing these seven simple things:
 * Immediately investigate all hang ups
 * Make sure your non-emergency and non-911 calls are answered and easily transferred to the PSAP dispatchers (see our suggestions for streaming of services, this could cause emergency calls from out of your jurisdiction)
 * Implement Text-to-911
+
+See also:
+* [The CIA Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-CIA-Massacre-of-Mount-Calvary-Baptist-Church) 
+* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) 
