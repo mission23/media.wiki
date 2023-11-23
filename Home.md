@@ -6,6 +6,14 @@ welcome to the media professionals wiki for the Creator’s mission 23 for life 
 ## what’s here
 here you will find articles, press releases, a quote database for then Creator’s direct quotes, supporting a/v materials, along with information intended just for broadcast and print media professionals and entities. 
 
+### latest advisories 
+* [Preventing a Church Massacre](https://github.com/mission23/media/wiki/Advisory:-Preventing-a-Church-Massacre)
+### latest notices
+* [Mount Calvary Baptist Church Closed until further notice](https://github.com/mission23/media/wiki/Notice:-Mount-Calvary-Baptist-Church) 
+### newest articles
+* [“When the Doves Cry” by Prince](https://github.com/mission23/media/wiki/“When-the-Doves-Cry”-by-Prince)
+     - Providing some insight to a song that actually forewarned of the massacre
+
 ## mission 23 wiki
 background information for any company objective in mission 23 or issue the Servants have been tasked with handling can be found in the mission 23 wiki. 
 
