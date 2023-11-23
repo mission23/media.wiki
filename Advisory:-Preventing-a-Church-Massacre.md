@@ -1,12 +1,18 @@
 A domestic terror group has targeted and attacked several churches in the central Kentucky area. The attacks have occurred near the end of Sunday morning worship services, just after noon. 
 
-The group blocked all exits with armed personnel and killed all of the individuals who were in attendance. 
+The group blocks all exits with armed personnel and kills all of the individuals who are in attendance. 
 
 The Creator advises that additional copycat groups have started forming and carrying out attacks of their own. Therefore, We are urging everyone to be vigilant on their way to church and to appoint a couple of members to keep watch during services. 
 
 These attacks have been so deadly, with no congregants left alive, due to the element of surprise and the blocking of all exits and the diversion of mobile phone calls which prevents calls to 911.
 
 The body disposal methods and the feeding of long term fraud schemes leave the victim’s in a legal “missing” status. In at least two of the church attacks charade services were conducted to attract members who were not present at the initial attack. 
+
+## Churches
+If you have been visited by this choir, or approached by a choir without a church, be aware this choir has advanced the attacks. 
+![IMG_0341](https://github.com/mission23/media/assets/140252803/ef663b6a-0bae-4dde-b37b-051dcff51656)
+
+Be extremely cautious for the immediate future. The attack occurs after their visit. They are merely seeing how many men will be needed. 
 
 ## Every Churchgoer
 Protect your church family by doing these seven simple things:
@@ -40,4 +46,4 @@ Protect your church family by doing these seven simple things:
 
 See also:
 * [The CIA Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-CIA-Massacre-of-Mount-Calvary-Baptist-Church) 
-* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) 
+* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) ``
