@@ -1,13 +1,12 @@
-The CIA has targeted and attacked several churches in the central Kentucky area. The attacks have occurred near the end of Sunday morning worship services, just after noon. 
+A domestic terror group has targeted and attacked several churches in the central Kentucky area. The attacks have occurred near the end of Sunday morning worship services, just after noon. 
 
-The CIA blocked all exits with armed personnel and killed all of the individuals who were in attendance. 
+The group blocked all exits with armed personnel and killed all of the individuals who were in attendance. 
 
-The Creator advises that additional groups have started forming and carrying out attacks of their own. Therefore, We are urging everyone to be vigilant on their way to church and to appoint a couple of members to keep watch during services. 
+The Creator advises that additional copycat groups have started forming and carrying out attacks of their own. Therefore, We are urging everyone to be vigilant on their way to church and to appoint a couple of members to keep watch during services. 
 
-These attacks have been so deadly, no congregants left alive, due to the element of surprise and the blocking of all exits and the diversion of mobile phone calls which prevents calls to 911.
+These attacks have been so deadly, with no congregants left alive, due to the element of surprise and the blocking of all exits and the diversion of mobile phone calls which prevents calls to 911.
 
-
-
+The body disposal methods and the feeding of long term fraud schemes leave the victim’s in a legal “missing” status. In at least two of the church attacks charade services were conducted to attract members who were not present at the initial attack. 
 
 ## Every Churchgoer
 Protect your church family by doing these seven simple things:
