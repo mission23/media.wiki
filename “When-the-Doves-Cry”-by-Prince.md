@@ -1,4 +1,4 @@
-Remember the song “When the Doves Cry” by the artist formerly known as Prince. The song places the listener, for lack of a better word, in Hell. Instead of fire and brimstone, they are mostly seated in the sanctuary of Mount Calvary Baptist Church in Lexington, Kentucky, on the day the CIA paid a visit. 
+Remember the song “When the Doves Cry” by the artist formerly known as Prince. The song places the listener, for lack of a better word, in Hell. Instead of fire and brimstone, they are mostly seated in the sanctuary of Mount Calvary Baptist Church in Lexington, Kentucky, on the day [the CIA led massacre](https://github.com/mission23/mission23/wiki/The-Massacre-of-Mount-Calvary-Baptist-Church).
 
 On April 2nd, 2023, a team of approximately fifty men and two women from the CIA, led by Annie Jacobsen, stormed the rural church and killed everyone in attendance for the Sunday morning worship session.
 
@@ -43,4 +43,7 @@ Prince asks a question, which I echo:
 
 > *“Why do we scream at each other? This is what it sounds like when the doves cry.”*
 
+See also:
+* [The Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-Massacre-of-Mount-Calvary-Baptist-Church) 
+* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) 
 
