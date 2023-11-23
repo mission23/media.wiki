@@ -46,4 +46,4 @@ Prince asks a question, which I echo:
 See also:
 * [The Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-Massacre-of-Mount-Calvary-Baptist-Church) 
 * [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) 
-
+* [Advisory: Preventing a Church Massacre](https://github.com/mission23/media/wiki/Advisory:-Preventing-a-Church-Massacre)
