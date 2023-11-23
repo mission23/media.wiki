@@ -29,7 +29,7 @@ Protect your church family by doing these seven simple things:
 
 ## Local Police Departments 
 * Increase traffic patrols, be on the lookout for empty car haulers, especially on nights before worship services or Bible studies. 
-* Increase contacts with local hotels, looking for large groups of mostly males, from out of town arriving nights before religious services. 
+* Increase contacts with local hotels, looking for large groups of mostly males, from out of town arriving nights before religious services. Monitor for the same groups partying, and crystal meth usage. 
 * Increase funeral escorts, make them required if possible. Have escorts attend the funerals. 
 
 ## PSAPs
