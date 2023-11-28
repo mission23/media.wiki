@@ -22,3 +22,9 @@ as of 2023-11-22 we are beginning to consolidate any previously posted articles 
 
 # discussions
 we invite anyone in the media to use the [discussions](https://github.com/mission23/media/discussions) and will help us answer questions faster. 
+
+# to do 
+the Creator has directed His servants to write and disseminate the truth about the following topics and issues:
+* 9/11 - The September 11th Attacks
+* 911 - How the CIA Hijacks Emergency Calls
+* Oklahoma City Bombing 
