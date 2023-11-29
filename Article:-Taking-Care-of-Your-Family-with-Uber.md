@@ -27,4 +27,13 @@ Front and center, with a tan like he used to get while working in his lawncare b
 
 ![IMG_1920](https://github.com/mission23/media/assets/140252803/8a434204-61e2-4fcb-a1dc-8f232630d871)
 
-On the right, from Georgetown, South Carolina is one of my favorite people of all time, Lenair Altman. Lenair and his wife, Marilyn, had funerals exactly one day apart—-shortly after meeting with CIA. 
+On the right in the drawing, from Georgetown, South Carolina is one of my favorite people of all time, Lenair Altman. Lenair and his Marilyn died within days of each other—-shortly after meeting with CIA. 
+
+![IMG_1925](https://github.com/mission23/media/assets/140252803/f2a80a8f-e281-40c8-a06e-5434026e3d96)
+
+The photo that the illustration was based on was in their house on South Bay Street in the Maryville neighborhood of Georgetown. 
+
+In my neighborhood, Overton Hills, in Sandy Springs, Georgia on the north side of metropolitan Atlanta I had a second mother, Julia White. Julia was so sweet and always looked after me like I was one of her children. [Her obituary](https://www.echovita.com/us/obituaries/ga/atlanta/julia-ann-white-10289723) helps me understand why they’d use her likeness so blatantly. 
+
+Julia was an accomplished professional, after a long career in computer programming she became a published author. Even in retirement she was helping others grow professionally by mentoring them. I know she has several headshots and a loving, well educated, daughter who could write more than the boilerplate text in that obituary. 
+
