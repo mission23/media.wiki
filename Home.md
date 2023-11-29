@@ -26,5 +26,16 @@ we invite anyone in the media to use the [discussions](https://github.com/missio
 # to do 
 the Creator has directed His servants to write and disseminate the truth about the following topics and issues:
 * 9/11 - The September 11th Attacks
+    - All 19 men were American citizens
+    - All were employees or contractors of the CIA
+    - Some of middle eastern descent, some Latino 
+    - They were told by CIA officials they would be assisting in training 
+    - All were in their seats at moment of impact, on all flights
+    - All calls from aircraft in flight were faked, produced in Langley 
+    - No passenger revolts
+    - Flight decks never breached
+    - Pilots not in control
+    - Flights were under control of FAA Boston
+    - Remote controlled via newly installed equipment on planes 
 * 911 - How the CIA Hijacks Emergency Calls
 * Oklahoma City Bombing 
