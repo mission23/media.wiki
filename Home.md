@@ -8,16 +8,6 @@ welcome to the media professionals wiki that covers topics related to the Creato
 ## what’s here
 here you will find articles, press releases, a quote database for the Creator’s direct quotes, supporting a/v materials, along with information intended for broadcast and print media professionals and entities, but everyone is welcome to read and share links to any content here. 
 
-## latest entries
-you’ll find links to the articles articles in the pages section. 
-
-### advisories 
-* Taking Care of Your Family with Uber
-* Preventing a Church Massacre
-### notices
-* Mount Calvary Baptist Church Lexington, KY CLOSED until further notice 
-### articles
-* Song: “When the Doves Cry” by Prince
 
 ## mission 23 wiki
 background information for any of the Creator’s objectives for mission 23 or issue the servants have been tasked with handling can be found in the [mission 23 wiki](https://github.com/mission23/mission23/wiki) 
