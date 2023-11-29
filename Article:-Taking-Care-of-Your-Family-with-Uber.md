@@ -1,5 +1,3 @@
-(Article not yet edited or published)
-
 The Creator had previously informed me about the CIA’s use of several apps that have a financial or social aspect to them.
 
 The financial apps (ie. Robinhood, Stash, Cash App) are used to covertly gather information about an individual’s finances. If a user’s finances are attractive, they may just become the company’s next “hotel.”
@@ -37,3 +35,9 @@ In my neighborhood, Overton Hills, in Sandy Springs, Georgia on the north side o
 
 Julia was an accomplished professional, after a long career in computer programming she became a published author. Even in retirement she was helping others grow professionally by mentoring them. I know she has several headshots and a loving, well educated, daughter who could write more than the boilerplate text in that obituary. 
 
+# Death by Delivery
+The people represented in the photo above have had their families tracked down and killed. Some of them by associations, my friends and family members made willingly in apps that incentivized them to help the CIA identify more. 
+
+As the coverup of the worst tragedy continues, more and more families are being destroyed. 
+
+The Creator urges everyone to immediately cease making connections to others in all applications, especially when there’s an incentive to do such. Never connect all of your contacts to any app or service. 
