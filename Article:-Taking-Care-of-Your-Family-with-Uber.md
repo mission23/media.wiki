@@ -1,5 +1,3 @@
-
-![IMG_1920](https://github.com/mission23/media/assets/140252803/c4426974-c012-4f9e-824d-6aa882f31cbc)
 (Article not yet edited or published)
 
 The Creator had previously informed me about the CIA’s use of several apps that have a financial or social aspect to them.
@@ -17,11 +15,16 @@ I did get one, just came in the form of one of those *Unanswered Prayers:* the o
 
 I still do not know why they will not send me a gift certificate to [Conor’s Steak and Seafood](https://github.com/mission23/mission23/wiki/Connor’s-Steak-and-Seafood).
 
-Tonight I decided to see what promotions were available, and to my surprise I found myself looking at people I love and miss so much. 
+Tonight I decided to see what promotions were available. Sure enough my cup overflowed again, but the good Lord above doesn’t pour these kinds of blessings, neither does any for profit entity—-unless you are a target. 
 
 ![IMG_1919](https://github.com/mission23/media/assets/140252803/db3b42cc-f5cb-4f1c-9e8e-f184b0cb436c)
 
+Want to see some of the CIA’s other targets? These are my friends. They’ve eliminated all but one of my family members, all of my church family, my step church family (if there’s such a thing), some of my friend’s families, by the looks of things they’re trying to attract the rest. 
+
 ![IMG_1918](https://github.com/mission23/media/assets/140252803/5e66d0d7-7226-45a1-b213-6691984e238d)
+
+Front and center, with a tan like he used to get while working in his lawncare business is my old roommate, Kris Delee. 
 
 ![IMG_1920](https://github.com/mission23/media/assets/140252803/8a434204-61e2-4fcb-a1dc-8f232630d871)
 
+On the right, from Georgetown, South Carolina is one of my favorite people of all time, Lenair Altman. Lenair and his wife, Marilyn, had funerals exactly one day apart—-shortly after meeting with CIA. 
