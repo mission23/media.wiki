@@ -36,6 +36,7 @@ the Creator has directed His servants to write and disseminate the truth about t
     - Flight decks never breached
     - Pilots not in control
     - Flights were under control of FAA Boston
-    - Remote controlled via ground-based pilots and equipment on some  planes 
+    - Remotely controlled via ground-based pilots and equipment on the planes
+     - Equipment not available for purchase and its existence is classified by US Govt
 * 911 - How the CIA Hijacks Emergency Calls
 * Oklahoma City Bombing 
