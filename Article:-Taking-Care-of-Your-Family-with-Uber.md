@@ -31,7 +31,7 @@ On the right in the drawing, from Georgetown, South Carolina is one of my favori
 
 The photo that the illustration was based on was in their house on South Bay Street in the Maryville neighborhood of Georgetown. 
 
-In my neighborhood, Overton Hills, in Sandy Springs, Georgia on the north side of metropolitan Atlanta I had a second mother, Julia White. Julia was so sweet and always looked after me like I was one of her children. [Her obituary](https://www.echovita.com/us/obituaries/ga/atlanta/julia-ann-white-10289723) helps me understand why they’d use her likeness so blatantly. 
+In my neighborhood, Overton Hills, in Sandy Springs, Georgia on the north side of metropolitan Atlanta I had a second mother, Julia White. Julia was so sweet and always looked after me like I was one of her children. [Her obituary](https://www.echovita.com/us/obituaries/ga/atlanta/julia-ann-white-10289723) helps me understand why they’d use her likeness so blatantly. Julia would be the woman on the left in the illustration. 
 
 Julia was an accomplished professional, after a long career in computer programming she became a published author. Even in retirement she was helping others grow professionally by mentoring them. I know she has several headshots and a loving, well educated, daughter who could write more than the boilerplate text in that obituary. 
 
