@@ -27,11 +27,11 @@ This Special Operation had me do a lot of things while wearing a uniform that di
 
 I had hoped to complete all of Mission 23 in the same uniform, the press conference would have given the entire black race a major shot in the arm. That press conference where I would announce the cure to every infectious disease known to man. All diseases are infectious in nature, including the group of diseases we all get that we consider “aging.”
 
-Before you disagree and point to something like a “disease” called Diabetes Type 1, realize that We don’t consider that a disease, it is condition that isn’t treated  right, the cause is an organ that isn’t working properly. In contrast, I had Diabetes type 2. My immune system started working as designed and my Diabetes type 2 disappeared.
+Before you disagree and point to something like a “disease” called Diabetes Type 1, realize that He doesn’t consider that a disease, it is condition that isn’t treated  correctly, the cause is part of an organ that isn’t working properly. In contrast, I had Diabetes type 2. My immune system started working as designed and my Diabetes type 2 disappeared.
 
 Before you think hereditary, think environmental. As a family, you all visit the same places at some point.
 
-During this special operation I was specially equipped with a subconscious that spoke to me conversationally. It was supposed to help me prepare for the press conference by giving me insight into how it worked at running the body.
+During this special operation I was specially equipped with a subconscious that spoke to me conversationally. It was supposed to help me prepare for the press conference by giving me insight into how it worked running the body.
 
 The Creator once said to me, “Consciouses only think. They think they can run their body too, and they are wrong.”
 
@@ -41,6 +41,6 @@ My subconscious also gave Us a lot of insight into the CIA’s forays into mind 
 
 So, I became a honeypot for the Creator. I do not know if it was an emergency change of status, but the things I’ve endured have been things no human ever should. Good thing, the Boss, already has a fix. Something all humans will enjoy receiving, and it doesn’t require medication. The Creator has ways.
 
-The next time you hear from me, I will be in a previously used uniform. Don’t worry my mother is always the same, so she gave me my new / previously used body too. Our mothers and grandmothers are always the same for TomTom and I. The Creator has ways.
+The next time you hear from me, I will be in a previously worn uniform. Don’t worry my mother is always the same, she gave me my previously worn body too. Our mothers and grandmothers are always the same for TomTom and I. The Creator has ways.
 
 * I wrote this while still being guilty of being black in the USA. Why so sensitive?
