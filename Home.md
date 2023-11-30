@@ -1,4 +1,5 @@
 (the use of all lower-case except for one specific use of the letter “c” is truly intentional)
+
 ![IMG_0012](https://github.com/mission23/media/assets/140292625/dc52a44b-3a8a-4922-bf4b-c2fcb9dc7aae)
 the servants of the Creator
 
