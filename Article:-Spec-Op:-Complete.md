@@ -2,9 +2,15 @@ For the past 46 years I’ve been operating in a very stealthy way. No one on Ea
 
 > Special operations or spec ops are military activities conducted, according to NATO, by “specially designated, organized, selected, trained, and equipped forces using unconventional techniques and modes of employment.” Special operations may include reconnaissance, unconventional warfare, and counterterrorism, and are typically conducted by small groups of highly trained personnel, emphasizing sufficiency, stealth, speed, and tactical coordination, commonly known as special forces.
 
+![IMG_0775](https://github.com/mission23/media/assets/140292625/1cb21d53-9f6a-4da2-972e-0425c745a3f1)
+
 I was so stealth, I could disappear on a moonless night. (See footnote)
 
+![IMG_0012](https://github.com/mission23/media/assets/140292625/578b1955-b70d-4cb7-8648-9bf82e6f2fe0)
+
 Don’t look stealth enough for you? Looks nothing like me. We are on the Sistine Chapel ceiling, you know.
+
+![IMG_0776](https://github.com/mission23/media/assets/140292625/97bdaa66-4590-483d-a64f-c2d05c6b532a)
 
 I’m the best one for Spec Ops. I’m always ready to get into some shit.
 
