@@ -19,6 +19,7 @@ I was not on one of our, if they could ever be called, routine missions. I was d
 My Commander just let me know that I can put my wings back on, gave me a halo too.
 
 ![IMG_1755](https://github.com/mission23/media/assets/140292625/a66c7b5f-81f1-4d3a-afd0-b055bedfb35d)
+(Photo taken 11/23/23 in front of 6626 GA-85, Riverdale, GA)
 
 Just joking, we never have wings or halos.
 
