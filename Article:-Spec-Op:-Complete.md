@@ -1,6 +1,6 @@
 For the past 46 years I’ve been operating in a very stealthy way. No one on Earth knew who I was. No one.
 > Special operations or spec ops are military activities conducted, according to NATO, by “specially designated, organized, selected, trained, and equipped forces using unconventional techniques and modes of employment.” Special operations may include reconnaissance, unconventional warfare, and counterterrorism, and are typically conducted by small groups of highly trained personnel, emphasizing sufficiency, stealth, speed, and tactical coordination, commonly known as special forces.
-I was so stealth, I could disappear on a moonless night.
+I was so stealth, I could disappear on a moonless night. (See footnote)
 Don’t look stealth enough for you? Looks nothing like me. We are on the Sistine Chapel ceiling, you know.
 I’m the best one for Spec Ops. I’m always ready to get into some shit.
 I was not on one of our, if they could ever be called, routine missions. I was doing things that are, in part, CLASSIFIED for the Creator.
@@ -16,3 +16,5 @@ My subconscious also gave Us a lot of insight into the CIA’s forays into mind 
 > In computer terminology, a honeypot is a computer security mechanism set to detect, deflect, or, in some manner, counteract attempts at unauthorized use of information systems. Generally, a honeypots consists of data (for example, in a network site) that appears to be a legitimate part of the site which contains information or resources of value to attackers. It is actually isolated, monitored, and capable of blocking or analyzing the attackers. This is similar to police sting operations, colloquially known as “baiting” a suspect.
 So, I became a honeypot for the Creator. I do not know if it was an emergency change of status, but the things I’ve endured have been things no human ever should. Good thing, the Boss, already has a fix. Something all humans will enjoy receiving, and it doesn’t require medication. The Creator has ways.
 The next time you hear from me, I will be in a previously used uniform. Don’t worry my mother is always the same, so she gave me my new / previously used body too. Our mothers and grandmothers are always the same for TomTom and I. The Creator has ways.
+
+* I wrote this while still being guilty of being black in the USA. Why so sensitive?
