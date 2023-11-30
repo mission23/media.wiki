@@ -18,6 +18,8 @@ I was not on one of our, if they could ever be called, routine missions. I was d
 
 My Commander just let me know that I can put my wings back on, gave me a halo too.
 
+![IMG_1755](https://github.com/mission23/media/assets/140292625/a66c7b5f-81f1-4d3a-afd0-b055bedfb35d)
+
 Just joking, we never have wings or halos.
 
 This Special Operation had me do a lot of things while wearing a uniform that differs from my normal. It’s not our first time using it, we’ve worked the rust orange one before (remember, we are all just shades of orange).
