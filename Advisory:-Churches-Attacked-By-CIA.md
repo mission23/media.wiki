@@ -10,3 +10,4 @@ Mount Zion Baptist Church in central Kentucky with a longtime fellowship partner
 
 The minister of music for Mount Calvary Baptist Church, for decades was also the minister of music at House of God on Georgetown Street in Lexington. Based on information we have received house of God was attacked two weeks ago and funeral arrangements have been announced or distributed for Peter. 
 
+People should not attend either of these churches that first praying or seeing coverage of it on both the local and national news. The Creator encourages everyone to pray before attending any funeral in the central Kentucky area, since the funerals are being used to simply kill additional people, adding to the death of the Bluegrass Genocide. 
