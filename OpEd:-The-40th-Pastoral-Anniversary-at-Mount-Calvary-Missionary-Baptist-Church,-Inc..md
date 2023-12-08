@@ -1,9 +1,11 @@
-Originally posted on [Medium](https://medium.com/@theServantsoftheCreator/40th-pastoral-anniversary-9ce004764732)
+Originally posted on [Medium](https://medium.com/@theServantsoftheCreator/40th-pastoral-anniversary-9ce004764732) - [pdf](https://github.com/mission23/media/blob/master/medium_articles/medium_40th_anniv_mcmbc.pdf)
 
 They want you to believe that my whole family gathered at Mount Calvary Baptist Church and we all did our part to celebrate the Rev. Dr. Felix G. Williams, III’s 40th Pastoral Anniversary.
 The event was the biggest, most advertised, event since the [massacre at Mount Calvary Baptist Church](https://medium.com/@micahthemf/the-massacre-at-mount-calvary-baptist-church-dc20f47b5726). Advertisements for the event on social media even showed Mount Calvary hosting a visiting church and guest speaker. The problem is the visiting church and guest speaker were both charades and according to the Creator, and have never prayed.
+
 I do not ever get the specifics of anyone’s prayers, but I can get summary or aggregate information when needed, and now it seems, whenever I need to validate if a church is even religious.
 The whole anniversary celebration was just every shade of wrong. I was at home at the CIA-kill facility, Legacy at Riverdale, in Riverdale, GA when a man who resembles the younger, much heavier me, stepped to the podium. The man resembled what most in central Kentucky remember when they think of me.
+
 
 The truth is, I was right here in Riverdale, completing what I considered to be an odd task for the Creator: taking a selfie with something showing the time and date (ignore the CIA minder in the background). We are just dumb servants, we just do, never asking the when’s or why’s.
 
